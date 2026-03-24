@@ -1,0 +1,263 @@
+body {
+    background-color: black;
+}
+
+/*Logo*/
+#logo {
+    margin-top: 10px;
+}
+
+/*Navegação*/
+#navegacao {
+    padding: 10px;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    #navegacao {
+        text-align: right;
+    }
+}
+
+#navegar {
+    color: rgba(255, 255, 255, 0.486);
+    text-decoration: none;
+    margin-left: 50px;
+    margin-right: 15px;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+#navegar2 {
+    color: rgba(255, 255, 255, 0.486);
+    text-decoration: none;
+    margin-left: 280px;
+    margin-right: 15px;
+    font-size: 19px;
+    transition: 0.3s;
+}
+
+
+#navegar:hover {
+    color: #8400ffe1;
+    font-size: 21px;
+}
+
+
+#navegar2:hover {
+    color: #8400ffe1;
+    font-size: 21px;
+}
+
+/*Centro*/
+#centro {
+    background-color: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+main {
+    margin-top: -20px;
+}
+
+/*Prouto*/
+#img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.produto {
+    background-color: rgba(230, 230, 230, 0.377);
+    padding: 15px;
+    border-radius: 10px;
+    color: rgb(0, 0, 0);
+    height: 100%;
+}
+
+#nome {
+    font-size: 28px;
+    margin-top: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#precoDoll {
+    font-size: 24px;
+    text-align: left;
+}
+
+#precoReal {
+    font-size: 32px;
+    text-align: left;
+    margin-top: -15px;
+}
+
+.precos {
+    margin-left: 10px;
+}
+
+/*Coluna 2*/
+.coluna2 {
+    margin-top: 20px;
+}
+
+.produto2 {
+    background-color: rgb(38, 17, 77);
+    color: whitesmoke;
+    width: 100%;
+    max-width: 420px;
+    padding: 14px;
+    border-radius: 7px;
+}
+
+/*Icones*/
+#icn {
+    font-size: 30px;
+    margin: 5px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+/*Barra de Busca*/
+#busca {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 2px solid rgba(245, 245, 245, 0.349);
+    background-color: rgb(20, 20, 20);
+    color: whitesmoke;
+    transition: 0.3s;
+}
+
+#busca:hover {
+    border: 2px solid rgba(132, 0, 255, 0.884);
+}
+
+/*Rodapé*/
+footer {
+    color: white;
+}
+
+/*Página do Produto*/
+#imglast {
+    border-radius: 10px;
+    margin-bottom: 10px;
+    object-fit: cover;
+}
+
+.imagensLastOfUs {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+#imagemTLOU {
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+}
+
+#nomeProduto70 {
+    margin-top: 20px;
+    font-size: clamp(35px, 5vw, 70px);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#precoDollProduto {
+    font-size: clamp(30px, 4vw, 52px);
+    text-align: left;
+}
+
+#precoRealProduto {
+    font-size: clamp(35px, 5vw, 60px);
+    text-align: left;
+    margin-top: -20px;
+}
+
+#real {
+    font-size: clamp(40px, 6vw, 75px);
+}
+
+#botao {
+    background-color: rgba(187, 187, 187, 0.219);
+    border: 1px solid rgba(0, 0, 0, 0.61);
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#botao:hover {
+    background-color: rgb(21, 4, 119);
+    border: 2px solid rgba(0, 0, 0, 0.733);
+}
+
+#bot {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.521);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: clamp(25px, 4vw, 45px);
+}
+
+#bot:hover {
+    color: rgb(255, 255, 255);
+}
+
+.frete {
+    background-color: rgba(189, 189, 189, 0.26);
+    border: 1px solid rgba(10, 10, 10, 0.61);
+    color: rgba(0, 73, 0, 0.521);
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.frete:hover {
+    background-color: rgba(189, 189, 189, 0.411);
+    border: 2px solid rgba(0, 0, 0, 0.733);
+    color: rgb(0, 0, 0);
+}
+
+#resultado {
+    background-color: rgba(189, 189, 189, 0.26);
+    border: 1px solid rgba(0, 0, 0, 0.61);
+    color: black;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 10px;
+    text-align: left;
+}
+
+#calcula {
+    color: rgb(0, 0, 0);
+    padding-top: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#cep {
+    width: 100%;
+    background-color: rgba(189, 189, 189, 0.26);
+    border: 1px solid rgba(0, 0, 0, 0.61);
+    color: rgb(0, 0, 0);
+}
+
+#cep:hover {
+    background-color: rgba(189, 189, 189, 0.411);
+    border: 2px solid rgba(0, 0, 0, 0.733);
+}
